@@ -25,7 +25,6 @@
 | **AnonLauncher** | Lightweight Minecraft launcher in Rust + Tauri with Microsoft login. | [GitHub](https://github.com/AnonBOTpl/Anon-Launcher) |
 | **SwiftDiffusion** | Local Stable Diffusion 1.5 GUI tuned for 6 GB VRAM, with inpainting and PL/EN interface. | [GitHub](https://github.com/AnonBOTpl/SwiftDiffusion) |
 | **MCC GUI V2** | GUI for Minecraft Console Client — multibox commander for running several accounts at once. | [GitHub](https://github.com/AnonBOTpl/MCC-GUI-V2) |
-| **Adaptive Aim RDR2** | Aim assist mod for Red Dead Redemption 2, with hit assist at full gallop and PL/EN menu. | [Nexus Mods](https://www.nexusmods.com/reddeadredemption2/mods/12503) |
 
 ---
 
@@ -38,7 +37,6 @@
   <a href="https://github.com/AnonBOTpl/ANOVA">🌀 ANOVA</a> ·
   <a href="https://anonbotpl.github.io/GemVirus/">🦠 GemVirus</a> ·
   <a href="https://anonbot.itch.io/gemvirus">🎮 itch.io</a> ·
-  <a href="https://www.nexusmods.com/reddeadredemption2/mods/12503">🤠 Nexus Mods</a> ·
   <a href="https://anonbotpl.github.io/">🌐 Portfolio</a>
 </p>
 
